@@ -1,0 +1,20 @@
+# Source control
+.git
+.gitignore
+
+# TypeScript config (not needed at runtime)
+tsconfig.json
+tsconfig.build.json
+
+# Dev tooling
+.eslintrc*
+.prettierrc*
+
+# Lock files (not needed in published package)
+package-lock.json
+yarn.lock
+
+# Misc
+*.log
+.DS_Store
+.vscode

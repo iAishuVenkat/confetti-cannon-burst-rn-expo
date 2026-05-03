@@ -1,0 +1,48 @@
+{
+  "name": "confetti-cannon-burst-rn-expo",
+  "version": "1.0.0",
+  "description": "A physics-based confetti burst animation for React Native and Expo. Particles launch from the bottom corners like party poppers, follow a gravity arc, and run entirely on the native thread via useNativeDriver.",
+  "main": "lib/index.js",
+  "module": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "source": "src/index.ts",
+  "files": [
+    "lib",
+    "src",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc --project tsconfig.build.json",
+    "prepare": "npm run build",
+    "prepublishOnly": "npm run type-check && npm run build",
+    "lint": "eslint src --ext .ts,.tsx",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [
+    "react-native",
+    "expo",
+    "confetti",
+    "animation",
+    "celebration",
+    "particles",
+    "burst",
+    "cannon",
+    "native-driver",
+    "react-native-svg"
+  ],
+  "author": "confetti-cannon-burst-rn-expo contributors",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-native": ">=0.73.0",
+    "react-native-svg": ">=13.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "react-native": "^0.73.0",
+    "react-native-svg": "^13.0.0",
+    "typescript": "^5.4.0"
+  }
+}
