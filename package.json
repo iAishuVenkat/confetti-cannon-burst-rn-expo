@@ -1,6 +1,6 @@
 {
   "name": "confetti-cannon-burst-rn-expo",
-  "version": "1.0.0",
+  "version": "1.0.4",
   "description": "A physics-based confetti burst animation for React Native and Expo. Particles launch from the bottom corners like party poppers, follow a gravity arc, and run entirely on the native thread via useNativeDriver.",
   "main": "lib/index.js",
   "module": "lib/index.js",

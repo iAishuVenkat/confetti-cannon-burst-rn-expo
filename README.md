@@ -7,9 +7,13 @@ A physics-based confetti burst animation for React Native and Expo. Particles la
 ## Preview
 
 <p align="center">
-  <img src="assets/effect1.png" alt="Confetti burst effect 1" width="280" />
+  <img src="https://raw.githubusercontent.com/iAishuVenkat/confetti-cannon-burst-rn-expo/main/assets/effect_Animation.gif" alt="Confetti cannon burst animation" width="320" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iAishuVenkat/confetti-cannon-burst-rn-expo/main/assets/effect1.png" alt="Confetti burst effect 1" width="280" />
   &nbsp;&nbsp;&nbsp;
-  <img src="assets/effect2.png" alt="Confetti burst effect 2" width="280" />
+  <img src="https://raw.githubusercontent.com/iAishuVenkat/confetti-cannon-burst-rn-expo/main/assets/effect2.png" alt="Confetti burst effect 2" width="280" />
 </p>
 
 Particles spawn from the bottom-left and bottom-right corners, arc upward to a random peak, then fall off screen — with spin and fade. Multiple bursts can play simultaneously.
